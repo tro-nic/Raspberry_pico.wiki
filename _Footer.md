@@ -1,0 +1,1 @@
+Escrito por: Angel Bautista (TRONIC SPA) 
